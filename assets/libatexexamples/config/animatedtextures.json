@@ -1,0 +1,83 @@
+{
+    "Animations": [
+        {
+            "AnimationPath": "block/stove_fire_animated",
+            "TargetPath": "block/stove_fire",
+            "NumColumns": 4,
+            "NumRows": 4,
+            "SecondsPerFrame": 0.1
+        },
+        {
+            "AnimationQualifiedPath": "libatexexamples:block/clock_animated",
+            "TargetQualifiedPath": "libatexexamples:block/clock",
+            "NumColumns": 4,
+            "NumRows": 4,
+            "NumFrames": 12,
+            "TimeOptions": {
+            }
+        },
+        {
+            "AnimationQualifiedPath": "libatexexamples:entity/humanoid/partial_face",
+            "TargetQualifiedPath": "game:entity/humanoid/trader",
+            "NumColumns": 3,
+            "NumRows": 3,
+            "NumFrames": 9,
+            "PaddingX": 2,
+            "PaddingY": 2,
+            "TargetOffsetX": 10,
+            "TargetOffsetY": 14,
+            "AtlasType": "entity",
+            "SecondsPerFrame": 0.5
+        },
+        {
+            "AnimationQualifiedPath": "libatexexamples:entity/humanoid/traderclothes/set1_animated",
+            "TargetQualifiedPath": "game:entity/humanoid/traderclothes/set1",
+            "NumColumns": 2,
+            "NumRows": 2,
+            "TargetOffsetX": 11,
+            "TargetOffsetY": 15,
+            "AtlasType": "entity",
+            "SecondsPerFrame": 0.5
+        },
+        {
+            "AnimationQualifiedPath": "libatexexamples:entity/humanoid/traderclothes/set2_animated",
+            "TargetQualifiedPath": "game:entity/humanoid/traderclothes/set2",
+            "NumColumns": 2,
+            "NumRows": 2,
+            "TargetOffsetX": 11,
+            "TargetOffsetY": 15,
+            "AtlasType": "entity",
+            "SecondsPerFrame": 0.5
+        },
+        {
+            "AnimationQualifiedPath": "libatexexamples:entity/humanoid/traderclothes/set3_animated",
+            "TargetQualifiedPath": "game:entity/humanoid/traderclothes/set3",
+            "NumColumns": 2,
+            "NumRows": 2,
+            "TargetOffsetX": 11,
+            "TargetOffsetY": 15,
+            "AtlasType": "entity",
+            "SecondsPerFrame": 0.5
+        },
+        {
+            "AnimationQualifiedPath": "libatexexamples:entity/humanoid/traderclothes/set4_animated",
+            "TargetQualifiedPath": "game:entity/humanoid/traderclothes/set4",
+            "NumColumns": 2,
+            "NumRows": 2,
+            "TargetOffsetX": 11,
+            "TargetOffsetY": 15,
+            "AtlasType": "entity",
+            "SecondsPerFrame": 0.5
+        },
+        {
+            "AnimationQualifiedPath": "libatexexamples:entity/humanoid/traderclothes/set5_animated",
+            "TargetQualifiedPath": "game:entity/humanoid/traderclothes/set5",
+            "NumColumns": 2,
+            "NumRows": 2,
+            "TargetOffsetX": 11,
+            "TargetOffsetY": 15,
+            "AtlasType": "entity",
+            "SecondsPerFrame": 0.5
+        }
+    ]
+}

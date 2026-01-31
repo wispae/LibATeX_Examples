@@ -1,0 +1,45 @@
+{
+    code: "cuckooclock",
+    behaviors: [
+        { name: "HorizontalOrientable" }
+    ],
+    variantgroups: [
+        { code: "side", loadFromProperties: "abstract/horizontalorientation" }
+    ],
+    creativeinventory: {
+        general: ["*-north"],
+        decorative: ["*-north"],
+        libatex: ["*-north"]
+    },
+    drawtype: "json",
+    shapebytype: {
+        "*-north": {
+            base: "block/cuckooclock",
+            rotateY: 0
+        },
+        "*-east": {
+            base: "block/cuckooclock",
+            rotateY: 270
+        },
+        "*-south": {
+            base: "block/cuckooclock",
+            rotateY: 180
+        },
+        "*-west": {
+            base: "block/cuckooclock",
+            rotateY: 90
+        }
+    },
+    sidesolid: {
+        all: false
+    },
+    sideopaque: {
+        all: false
+    },
+    rainPermeable: false,
+    lightAbsorption: 0,
+    resistance: 1,
+    materialdensity: 11500,
+    replaceable: 90,
+    blockMaterial: "Wood"
+}

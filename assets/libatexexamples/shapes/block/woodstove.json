@@ -1,0 +1,297 @@
+{
+	"editor": {
+		"collapsedPaths": "Root/stove_transform_base/stove_base/chimney_transform_base",
+		"allAngles": false,
+		"entityTextureMode": false
+	},
+	"textureWidth": 16,
+	"textureHeight": 16,
+	"textureSizes": {
+	},
+	"textures": {
+		"fire": "block/stove_fire",
+		"leaded": "game:block/glass/leaded",
+		"molybdochalkos": "game:block/metal/plate/molybdochalkos",
+		"iron1": "game:block/metal/sheet/iron1",
+		"aged": "game:block/wood/debarked/aged"
+	},
+	"elements": [
+		{
+			"name": "stove_transform_base",
+			"from": [ 0.0, 0.0, 0.0 ],
+			"to": [ 0.0, 0.0, 0.0 ],
+			"faces": {
+				"north": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"east": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"south": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"west": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"up": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+				"down": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false }
+			},
+			"children": [
+				{
+					"name": "stove_base",
+					"from": [ 1.0, 4.0, 1.0 ],
+					"to": [ 15.0, 16.0, 15.0 ],
+					"rotationOrigin": [ 1.0, 4.0, 1.0 ],
+					"faces": {
+						"north": { "texture": "#molybdochalkos", "uv": [ 1.0, 0.0, 15.0, 12.0 ], "windMode": [-1,-1,-1,-1], "windData": [0,1,1,0] },
+						"east": { "texture": "#molybdochalkos", "uv": [ 1.0, 0.0, 15.0, 12.0 ], "windMode": [-1,-1,-1,-1], "windData": [0,1,1,0] },
+						"south": { "texture": "#molybdochalkos", "uv": [ 1.0, 0.0, 15.0, 12.0 ], "windMode": [-1,-1,-1,-1], "windData": [0,0,1,1] },
+						"west": { "texture": "#molybdochalkos", "uv": [ 1.0, 0.0, 15.0, 12.0 ], "windMode": [-1,-1,-1,-1], "windData": [0,0,1,1] },
+						"up": { "texture": "#molybdochalkos", "uv": [ 1.0, 1.0, 15.0, 15.0 ], "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1] },
+						"down": { "texture": "#molybdochalkos", "uv": [ 1.0, 1.0, 15.0, 15.0 ], "windMode": [-1,-1,-1,-1] }
+					},
+					"children": [
+						{
+							"name": "leg_1",
+							"from": [ 0.0, -4.0, 0.0 ],
+							"to": [ 2.0, 0.0, 2.0 ],
+							"rotationOrigin": [ 0.0, -4.0, 0.0 ],
+							"faces": {
+								"north": { "texture": "#molybdochalkos", "uv": [ 13.0, 12.0, 15.0, 16.0 ] },
+								"east": { "texture": "#molybdochalkos", "uv": [ 13.0, 12.0, 15.0, 16.0 ], "windMode": [-1,-1,-1,-1] },
+								"south": { "texture": "#molybdochalkos", "uv": [ 1.0, 12.0, 3.0, 16.0 ], "windMode": [-1,-1,-1,-1] },
+								"west": { "texture": "#molybdochalkos", "uv": [ 1.0, 12.0, 3.0, 16.0 ], "windMode": [-1,-1,-1,-1] },
+								"up": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+								"down": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "windMode": [-1,-1,-1,-1] }
+							}
+						},
+						{
+							"name": "leg_2",
+							"from": [ 0.0, -4.0, 12.0 ],
+							"to": [ 2.0, 0.0, 14.0 ],
+							"rotationOrigin": [ 0.0, -4.0, 12.0 ],
+							"faces": {
+								"north": { "texture": "#molybdochalkos", "uv": [ 13.0, 12.0, 15.0, 16.0 ] },
+								"east": { "texture": "#molybdochalkos", "uv": [ 1.0, 12.0, 3.0, 16.0 ], "windMode": [-1,-1,-1,-1] },
+								"south": { "texture": "#molybdochalkos", "uv": [ 1.0, 12.0, 3.0, 16.0 ], "windMode": [-1,-1,-1,-1] },
+								"west": { "texture": "#molybdochalkos", "uv": [ 13.0, 12.0, 15.0, 16.0 ], "windMode": [-1,-1,-1,-1] },
+								"up": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+								"down": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "windMode": [-1,-1,-1,-1] }
+							}
+						},
+						{
+							"name": "leg_3",
+							"from": [ 12.0, -4.0, 12.0 ],
+							"to": [ 14.0, 0.0, 14.0 ],
+							"rotationOrigin": [ 12.0, -4.0, 12.0 ],
+							"faces": {
+								"north": { "texture": "#molybdochalkos", "uv": [ 1.0, 12.0, 3.0, 16.0 ] },
+								"east": { "texture": "#molybdochalkos", "uv": [ 1.0, 12.0, 3.0, 16.0 ], "windMode": [-1,-1,-1,-1] },
+								"south": { "texture": "#molybdochalkos", "uv": [ 13.0, 12.0, 15.0, 16.0 ], "windMode": [-1,-1,-1,-1] },
+								"west": { "texture": "#molybdochalkos", "uv": [ 13.0, 12.0, 15.0, 16.0 ], "windMode": [-1,-1,-1,-1] },
+								"up": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+								"down": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "windMode": [-1,-1,-1,-1] }
+							}
+						},
+						{
+							"name": "leg_4",
+							"from": [ 12.0, -4.0, 0.0 ],
+							"to": [ 14.0, 0.0, 2.0 ],
+							"rotationOrigin": [ 12.0, -4.0, 0.0 ],
+							"faces": {
+								"north": { "texture": "#molybdochalkos", "uv": [ 1.0, 12.0, 3.0, 16.0 ] },
+								"east": { "texture": "#molybdochalkos", "uv": [ 13.0, 12.0, 15.0, 16.0 ], "windMode": [-1,-1,-1,-1] },
+								"south": { "texture": "#molybdochalkos", "uv": [ 13.0, 12.0, 15.0, 16.0 ], "windMode": [-1,-1,-1,-1] },
+								"west": { "texture": "#molybdochalkos", "uv": [ 1.0, 12.0, 3.0, 16.0 ], "windMode": [-1,-1,-1,-1] },
+								"up": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+								"down": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 2.0, 2.0 ], "windMode": [-1,-1,-1,-1] }
+							}
+						},
+						{
+							"name": "door_transform_base",
+							"from": [ 1.0, 1.0, 14.0 ],
+							"to": [ 1.0, 1.0, 14.0 ],
+							"rotationOrigin": [ 1.0, 1.0, 14.0 ],
+							"faces": {
+								"north": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"east": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"south": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"west": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"up": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"down": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false }
+							},
+							"children": [
+								{
+									"name": "door_1",
+									"from": [ 0.0, 0.0, 0.0 ],
+									"to": [ 1.0, 9.0, 1.0 ],
+									"faces": {
+										"north": { "texture": "#null", "uv": [ 0.0, 0.0, 1.0, 9.0 ], "enabled": false },
+										"east": { "texture": "#iron1", "uv": [ 13.0, 4.0, 14.0, 13.0 ], "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#iron1", "uv": [ 12.0, 4.0, 13.0, 13.0 ], "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#iron1", "uv": [ 11.0, 4.0, 12.0, 13.0 ], "windMode": [-1,-1,-1,-1] },
+										"up": { "texture": "#null", "uv": [ 0.0, 0.0, 1.0, 1.0 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"down": { "texture": "#iron1", "uv": [ 2.0, 13.0, 3.0, 14.0 ], "windMode": [-1,-1,-1,-1] }
+									}
+								},
+								{
+									"name": "door_2",
+									"from": [ 0.0, 9.0, 0.0 ],
+									"to": [ 10.0, 10.0, 1.0 ],
+									"rotationOrigin": [ 0.0, 9.0, 0.0 ],
+									"faces": {
+										"north": { "texture": "#null", "uv": [ 0.0, 0.0, 10.0, 1.0 ], "enabled": false },
+										"east": { "texture": "#null", "uv": [ 0.0, 0.0, 1.0, 1.0 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"south": { "texture": "#iron1", "uv": [ 4.0, 2.0, 14.0, 3.0 ], "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#iron1", "uv": [ 2.0, 2.0, 3.0, 3.0 ], "windMode": [-1,-1,-1,-1] },
+										"up": { "texture": "#iron1", "uv": [ 2.0, 2.0, 12.0, 3.0 ], "windMode": [-1,-1,-1,-1] },
+										"down": { "texture": "#iron1", "uv": [ 2.0, 13.0, 12.0, 14.0 ], "windMode": [-1,-1,-1,-1] }
+									}
+								},
+								{
+									"name": "door_3",
+									"from": [ 10.0, 1.0, 0.0 ],
+									"to": [ 12.0, 10.0, 1.0 ],
+									"rotationOrigin": [ 10.0, 1.0, 0.0 ],
+									"faces": {
+										"north": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 9.0 ], "enabled": false },
+										"east": { "texture": "#iron1", "uv": [ 13.0, 5.0, 14.0, 14.0 ], "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#iron1", "uv": [ 11.0, 4.0, 13.0, 13.0 ], "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#iron1", "uv": [ 10.0, 4.0, 11.0, 13.0 ], "windMode": [-1,-1,-1,-1] },
+										"up": { "texture": "#iron1", "uv": [ 12.0, 2.0, 14.0, 3.0 ], "windMode": [-1,-1,-1,-1] },
+										"down": { "texture": "#null", "uv": [ 0.0, 0.0, 2.0, 1.0 ], "windMode": [-1,-1,-1,-1], "enabled": false }
+									},
+									"children": [
+										{
+											"name": "handle_base",
+											"from": [ 0.4, 3.4, 0.1 ],
+											"to": [ 1.6, 4.6, 1.1 ],
+											"rotationOrigin": [ 1.0, 4.0, 0.1 ],
+											"rotationZ": 45.0,
+											"faces": {
+												"north": { "texture": "#null", "uv": [ 0.0, 0.0, 1.0, 1.0 ], "enabled": false },
+												"east": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 1.0, 1.0 ], "windMode": [-1,-1,-1,-1] },
+												"south": { "texture": "#molybdochalkos", "uv": [ 2.0, 2.0, 3.0, 3.0 ], "windMode": [-1,-1,-1,-1] },
+												"west": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 1.0, 1.0 ], "windMode": [-1,-1,-1,-1] },
+												"up": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 1.0, 1.0 ], "windMode": [-1,-1,-1,-1] },
+												"down": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 1.0, 1.0 ], "windMode": [-1,-1,-1,-1] }
+											},
+											"children": [
+												{
+													"name": "Cube2",
+													"from": [ 0.4, 0.4, 1.0 ],
+													"to": [ 0.8, 0.8, 2.5 ],
+													"rotationOrigin": [ 0.4, 0.4, 1.0 ],
+													"faces": {
+														"north": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+														"east": { "texture": "#molybdochalkos", "uv": [ 4.0, 2.0, 5.5, 2.5 ], "windMode": [-1,-1,-1,-1] },
+														"south": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+														"west": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 1.5, 0.5 ], "windMode": [-1,-1,-1,-1] },
+														"up": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 0.5, 1.5 ], "windMode": [-1,-1,-1,-1] },
+														"down": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 0.5, 1.5 ], "windMode": [-1,-1,-1,-1] }
+													}
+												},
+												{
+													"name": "Cube3",
+													"from": [ 0.4, -1.2, 2.5 ],
+													"to": [ 0.8, 0.8, 2.9 ],
+													"rotationOrigin": [ 0.4, -1.2, 2.5 ],
+													"faces": {
+														"north": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 0.5, 2.0 ] },
+														"east": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 0.5, 2.0 ], "windMode": [-1,-1,-1,-1] },
+														"south": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 0.5, 2.0 ], "windMode": [-1,-1,-1,-1] },
+														"west": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 0.5, 2.0 ], "windMode": [-1,-1,-1,-1] },
+														"up": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1] },
+														"down": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false }
+													}
+												},
+												{
+													"name": "Cube4",
+													"from": [ 0.3, -1.3, 2.4 ],
+													"to": [ 0.9, 0.3, 3.0 ],
+													"rotationOrigin": [ 0.6, -1.3, 2.7 ],
+													"rotationY": -45.0,
+													"faces": {
+														"north": { "texture": "#aged", "uv": [ 0.0, 0.0, 0.5, 1.5 ], "windMode": [-1,-1,-1,-1] },
+														"east": { "texture": "#aged", "uv": [ 0.0, 0.0, 0.5, 1.5 ], "windMode": [-1,-1,-1,-1] },
+														"south": { "texture": "#aged", "uv": [ 0.0, 0.0, 0.5, 1.5 ], "windMode": [-1,-1,-1,-1] },
+														"west": { "texture": "#aged", "uv": [ 0.0, 0.0, 0.5, 1.5 ], "windMode": [-1,-1,-1,-1] },
+														"up": { "texture": "#aged", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "windMode": [-1,-1,-1,-1] },
+														"down": { "texture": "#aged", "uv": [ 0.0, 2.0, 0.5, 2.5 ], "windMode": [-1,-1,-1,-1] }
+													}
+												}
+											]
+										}
+									]
+								},
+								{
+									"name": "door_4",
+									"from": [ 1.0, 0.0, 0.0 ],
+									"to": [ 12.0, 1.0, 1.0 ],
+									"rotationOrigin": [ 1.0, 0.0, 0.0 ],
+									"faces": {
+										"north": { "texture": "#null", "uv": [ 0.0, 0.0, 11.0, 1.0 ], "enabled": false },
+										"east": { "texture": "#iron1", "uv": [ 2.0, 2.0, 3.0, 3.0 ], "windMode": [-1,-1,-1,-1] },
+										"south": { "texture": "#iron1", "uv": [ 3.0, 13.0, 14.0, 14.0 ], "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#null", "uv": [ 0.0, 0.0, 1.0, 1.0 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"up": { "texture": "#iron1", "uv": [ 3.0, 13.0, 14.0, 14.0 ], "windMode": [-1,-1,-1,-1] },
+										"down": { "texture": "#null", "uv": [ 0.0, 0.0, 11.0, 1.0 ], "enabled": false }
+									}
+								},
+								{
+									"name": "fire_backdrop",
+									"from": [ 1.0, 1.0, 0.0 ],
+									"to": [ 10.0, 9.0, 0.1 ],
+									"rotationOrigin": [ 1.0, 1.0, 0.0 ],
+									"faces": {
+										"north": { "texture": "#fire", "uv": [ 0.0, 0.0, 16.0, 8.0 ], "autoUv": false, "enabled": false },
+										"east": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 8.0 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"south": { "texture": "#fire", "uv": [ 0.0, 0.0, 16.0, 16.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 8.0 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"up": { "texture": "#null", "uv": [ 0.0, 0.0, 9.0, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"down": { "texture": "#null", "uv": [ 0.0, 0.0, 9.0, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false }
+									}
+								},
+								{
+									"name": "window",
+									"from": [ 1.0, 1.0, 0.7 ],
+									"to": [ 10.0, 9.0, 0.8 ],
+									"rotationOrigin": [ 1.0, 1.0, 0.7 ],
+									"faces": {
+										"north": { "texture": "#null", "uv": [ 0.0, 0.0, 9.0, 8.0 ], "enabled": false },
+										"east": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 8.0 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"south": { "texture": "#leaded", "uv": [ 0.0, 0.0, 16.0, 16.0 ], "autoUv": false, "windMode": [-1,-1,-1,-1] },
+										"west": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 8.0 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"up": { "texture": "#null", "uv": [ 0.0, 0.0, 9.0, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false },
+										"down": { "texture": "#null", "uv": [ 0.0, 0.0, 9.0, 0.5 ], "windMode": [-1,-1,-1,-1], "enabled": false }
+									}
+								}
+							]
+						},
+						{
+							"name": "chimney_transform_base",
+							"from": [ 5.0, 12.0, 4.0 ],
+							"to": [ 5.0, 12.0, 4.0 ],
+							"rotationOrigin": [ 7.0, 12.0, 4.0 ],
+							"faces": {
+								"north": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"east": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"south": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"west": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"up": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false },
+								"down": { "texture": "#null", "uv": [ 0.0, 0.0, 0.5, 0.5 ], "enabled": false }
+							},
+							"children": [
+								{
+									"name": "chimney",
+									"from": [ 0.0, 0.0, -2.0 ],
+									"to": [ 4.0, 16.0, 2.0 ],
+									"rotationOrigin": [ 0.0, 0.0, -2.0 ],
+									"faces": {
+										"north": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 4.0, 16.0 ] },
+										"east": { "texture": "#molybdochalkos", "uv": [ 12.0, 0.0, 16.0, 16.0 ], "windMode": [-1,-1,-1,-1], "windData": [1,2,2,1] },
+										"south": { "texture": "#molybdochalkos", "uv": [ 8.0, 0.0, 12.0, 16.0 ], "windMode": [-1,-1,-1,-1], "windData": [1,1,2,2] },
+										"west": { "texture": "#molybdochalkos", "uv": [ 4.0, 0.0, 8.0, 16.0 ], "windMode": [-1,-1,-1,-1], "windData": [1,1,2,2] },
+										"up": { "texture": "#molybdochalkos", "uv": [ 0.0, 0.0, 4.0, 4.0 ], "windMode": [-1,-1,-1,-1], "windData": [2,2,2,2] },
+										"down": { "texture": "#null", "uv": [ 0.0, 0.0, 4.0, 4.0 ], "windMode": [-1,-1,-1,-1], "windData": [1,1,1,1], "enabled": false }
+									}
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	]}

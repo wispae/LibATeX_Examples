@@ -1,0 +1,12 @@
+{
+    type: "content",
+    modid: "libatexexamples",
+    name: "LibATex Examples",
+    authors: [ "Nanotect" ],
+    description: "Provides example textures and configurations for LibATex",
+    version: "1.0.0",
+    dependencies: {
+        game: "*"
+    },
+    side: "Client"
+}

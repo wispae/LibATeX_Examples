@@ -1,0 +1,46 @@
+{
+    code: "woodstove",
+    behaviors: [
+        { name: "HorizontalOrientable" }
+    ],
+    variantgroups: [
+        { code: "side", loadFromProperties: "abstract/horizontalorientation" }
+    ],
+    creativeinventory: {
+        general: [ "*-north" ],
+        decorative: [ "*-north" ],
+        libatex: [ "*-north" ]
+    },
+    drawtype: "json",
+    shapebytype: {
+        "*-north": {
+            base: "block/woodstove",
+            rotateY: 0
+        },
+        "*-east": {
+            base: "block/woodstove",
+            rotateY: 270
+        },
+        "*-south": {
+            base: "block/woodstove",
+            rotateY: 180
+        },
+        "*-west": {
+            base: "block/woodstove",
+            rotateY: 90
+        }
+    },
+    sidesolid: {
+        all: false
+    },
+    sideopaque: {
+        all: false
+    },
+    rainPermeable: false,
+    lightAbsorption: 0,
+    resistance: 1,
+    materialdensity: 11500,
+    replaceable: 90,
+    blockMaterial: "Metal",
+    lightHsv: [7, 7, 16]
+}
